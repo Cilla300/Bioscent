@@ -1,0 +1,2 @@
+0 PANDA
+1 NO PANDA
